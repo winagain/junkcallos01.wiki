@@ -13,7 +13,9 @@ Anyone interest to develop , please feel free to do it , FYI , i'm not a hardcor
 
 To install :
 Step 1. download https://github.com/winagain/junkcallos01/blob/master/bin/AndroidCalls.apk?raw=true in your mobile phone
+
 Step 2. please must press "Download Juncall Data" once and press "TurnOn"
+
 Step 3. this APP will auto start as service , no need to press "TurnOn" again.
 
 
