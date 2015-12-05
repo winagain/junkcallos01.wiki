@@ -11,7 +11,8 @@ why need to create this ?
 
 Anyone interest to develop , please feel free to do it , FYI , i'm not a hardcore Android developer. 
 
-To install :
+To install
+
 Step 1. download https://github.com/winagain/junkcallos01/blob/master/bin/AndroidCalls.apk?raw=true in your mobile phone
 
 Step 2. please must press "Download Juncall Data" once and press "TurnOn"
